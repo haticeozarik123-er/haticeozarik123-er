@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Hatice Özarık!
 
-<!--
-**haticeozarik123-er/haticeozarik123-er** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python | Data Analytics | Excel Dashboards
 
-Here are some ideas to get you started:
+I'm building my skills in Python programming, data analysis, and automation through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests include transforming raw data into meaningful insights, creating clear visualizations, and solving practical problems with code.
+
+### Technical Skills
+
+- **Python:** pandas, NumPy, Matplotlib, SciPy
+- **Data Analysis:** Data cleaning, exploratory analysis, and visualization
+- **Excel:** Dashboards, Pivot Tables, KPI reporting
+- **Scientific Computing:** Astropy and astronomical data analysis
+- **Currently Learning:** Automation, machine learning, and Git/GitHub
+
+### What I'm Working Toward
+
+- Building practical business analytics projects
+- Developing reusable Python scripts for data processing
+- Improving reporting and dashboard solutions
+- Exploring exoplanet data using Python
+
+### Open to Opportunities
+
+I'm interested in freelance data analysis, Excel reporting, Python automation projects, and international remote opportunities.
+
+I'm continuously improving my skills and building a portfolio of practical, well-documented projects.
+
+### Let's Connect
+
+Explore my repositories to follow my learning journey and upcoming projects.
